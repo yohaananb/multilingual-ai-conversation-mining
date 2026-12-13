@@ -1,0 +1,10 @@
+# Notebooks were run in Google Colab
+scikit-learn==1.6.1
+pandas
+numpy
+scipy
+matplotlib
+joblib
+datasets
+sentence-transformers
+torch
